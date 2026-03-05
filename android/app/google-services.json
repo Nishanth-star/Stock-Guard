@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "591970502728",
+    "project_id": "smart-kitchen-app-94d37",
+    "storage_bucket": "smart-kitchen-app-94d37.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:591970502728:android:aec9dc2609e72c9316307d",
+        "android_client_info": {
+          "package_name": "com.example.nishanth_supermarket"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyClf2tREg_0ZfblynjrdW76haP0MmzKchI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
